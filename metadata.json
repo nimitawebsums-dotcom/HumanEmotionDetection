@@ -1,0 +1,6 @@
+{
+  "name": "VisageLab — Human Emotion Prediction",
+  "description": "Facial expression analysis and human emotion prediction studio supporting live camera capture, image upload, and calibrated emotion probability scoring.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
